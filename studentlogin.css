@@ -1,0 +1,388 @@
+/* ============ RESET ============ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background: #eef3fb;
+  color: #1c2340;
+}
+
+/* ============ HEADER ============ */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  padding: 14px 40px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Put your logo image on top of this circle placeholder */
+.logo-img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.college-name h1 {
+  font-size: 18px;
+  font-weight: 800;
+  color: #16234a;
+  line-height: 1.25;
+  letter-spacing: 0.3px;
+}
+
+.college-name p {
+  font-size: 13px;
+  font-weight: 600;
+  color: #16234a;
+  letter-spacing: 1px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #16234a;
+  font-size: 15px;
+}
+
+.cap-icon {
+  font-size: 18px;
+}
+
+/* ============ HERO ============ */
+.hero {
+  padding: 40px 5vw 60px;
+  background:
+    linear-gradient(180deg, rgba(180, 205, 235, 0.55), rgba(230, 240, 250, 0.85)),
+    repeating-linear-gradient(90deg, #cfe0f2 0 40px, #c3d8ee 40px 80px);
+  min-height: 80vh;
+}
+
+/* ============ LOGIN CARD ============ */
+.login-card {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 20px 45px rgba(20, 40, 90, 0.15);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+}
+
+/* ----- Welcome panel (left) ----- */
+.welcome-panel {
+  background: #eef4fc;
+  padding: 48px 40px;
+  position: relative;
+}
+
+.welcome-panel h2 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1a2c6b;
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+
+.welcome-panel p {
+  font-size: 14px;
+  color: #4a5578;
+  max-width: 260px;
+  margin-bottom: 30px;
+}
+
+.illustration {
+  position: relative;
+  width: 100%;
+  max-width: 300px;
+}
+
+.illustration svg {
+  width: 100%;
+  height: auto;
+}
+
+.float-icon {
+  position: absolute;
+  background: #ffffff;
+  border: 1px solid #dbe4f5;
+  border-radius: 8px;
+  padding: 6px 8px;
+  font-size: 14px;
+  box-shadow: 0 4px 10px rgba(30, 60, 120, 0.08);
+}
+
+.icon-1 { top: 10px;  left: 60px; }
+.icon-2 { top: 40px;  right: 10px; }
+.icon-3 { top: 100px; left: 0; }
+.icon-4 { bottom: 30px; right: 0; }
+.icon-5 { top: 5px;   right: 90px; }
+
+/* ----- Form panel (right) ----- */
+.form-panel {
+  padding: 48px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.form-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+.user-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #2f5fd6;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.form-heading h3 {
+  font-size: 20px;
+  font-weight: 800;
+  color: #16234a;
+}
+
+.form-heading p {
+  font-size: 13px;
+  color: #8590ad;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #dde3f0;
+  border-radius: 10px;
+  padding: 12px 14px;
+  background: #fbfcfe;
+}
+
+.input-wrap input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #1c2340;
+}
+
+.input-icon,
+.toggle-eye {
+  color: #9aa4bd;
+  font-size: 15px;
+}
+
+.forgot-row {
+  text-align: right;
+  margin-top: -6px;
+}
+
+.forgot-row a {
+  font-size: 13px;
+  color: #2f5fd6;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #2748d1;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.login-btn:hover {
+  background: #1e39ac;
+}
+
+.arrow {
+  background: rgba(255,255,255,0.2);
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+}
+
+.divider {
+  text-align: center;
+  position: relative;
+  color: #a3abc2;
+  font-size: 12px;
+  margin: 4px 0;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 42%;
+  height: 1px;
+  background: #e3e7f2;
+}
+
+.divider::before { left: 0; }
+.divider::after { right: 0; }
+
+.google-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #fff;
+  border: 1px solid #dde3f0;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1c2340;
+  cursor: pointer;
+}
+
+.g-icon {
+  font-weight: 800;
+  color: #4285f4;
+}
+
+.new-student {
+  text-align: center;
+  font-size: 13px;
+  color: #6b7290;
+  margin-top: 6px;
+}
+
+.new-student a {
+  color: #2f5fd6;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* ============ FEATURES STRIP ============ */
+.features-strip {
+  max-width: 1000px;
+  margin: 24px auto 0;
+  background: #dfeafc;
+  border-radius: 18px;
+  padding: 24px 32px;
+}
+
+.features-strip h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #16234a;
+  margin-bottom: 18px;
+}
+
+.features-grid {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.feature-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 90px;
+}
+
+.feature-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  box-shadow: 0 3px 8px rgba(30, 60, 120, 0.1);
+}
+
+.feature-item p {
+  font-size: 12px;
+  font-weight: 600;
+  color: #33406b;
+  text-align: center;
+}
+
+/* ============ FOOTER ============ */
+.site-footer {
+  background: #101a3d;
+  color: #cfd6ee;
+  text-align: center;
+  padding: 18px;
+  font-size: 13px;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 780px) {
+  .site-header {
+    padding: 14px 20px;
+  }
+
+  .college-name h1 {
+    font-size: 14px;
+  }
+
+  .login-card {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome-panel,
+  .form-panel {
+    padding: 32px 24px;
+  }
+
+  .illustration {
+    margin: 0 auto;
+  }
+
+  .features-grid {
+    justify-content: center;
+  }
+}
